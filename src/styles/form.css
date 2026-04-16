@@ -1,0 +1,49 @@
+.create-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #000000;
+}
+
+.create-container h2 {
+  color: #ffffff !important;
+  margin-bottom: 30px;
+}
+
+.create-form {
+  background-color: #1a1a1a;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #333;
+}
+
+.form-row label {
+  color: #f5c518 !important; 
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-row input, .form-row select {
+  width: 100%;
+  padding: 12px;
+  background-color: #262626; 
+  border: 1px solid #444;
+  color: #ffffff !important; 
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.button-row button {
+  width: 100%;
+  padding: 15px;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
